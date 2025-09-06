@@ -1,0 +1,14 @@
+{
+  "ConnectionStrings": {
+    "Default": "Server=localhost;Database=Products;User Id=sa;Password=Pass@word;"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft": "Warning"
+    }
+  },
+  "FeatureX": {
+    "Enabled": "false"
+  }
+}

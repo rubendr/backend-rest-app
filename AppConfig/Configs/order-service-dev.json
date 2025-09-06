@@ -1,0 +1,6 @@
+{
+  "ConnectionStrings:Default": "Server=localhost;Database=ProductsDev;User Id=sa;Password=DevPass;",
+  "Logging:LogLevel:Default": "Information",
+  "Logging:LogLevel:Microsoft": "Warning",
+  "FeatureX:Enabled": "true"
+}

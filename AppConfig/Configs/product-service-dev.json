@@ -1,0 +1,8 @@
+{
+  "ConnectionStrings": {
+    "Default": "Server=localhost;Database=ProductsDev;User Id=sa;Password=DevPass;"
+  },
+  "FeatureX": {
+    "Enabled": "true"
+  }
+}
